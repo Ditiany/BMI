@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 【不能改】颜色名字一旦改了，themes.xml 和 jieguo_mianban.xml 里的 @color/ 也要一起改。 -->
+<!-- 【能改】# 后面的色号。浅灰不是一个固定单词，就是这里的 F5F5F5。前两位 FF 是不透明度。 -->
+<resources>
+    <color name="purple_200">#FFBB86FC</color> <!-- 向导生成的浅紫。主题没用到也可以留着。 -->
+    <color name="purple_500">#FF6200EE</color> <!-- 标题栏主色。themes.xml 的 colorPrimary 在用。 -->
+    <color name="purple_700">#FF3700B3</color> <!-- 更深的紫。状态栏在用。 -->
+    <color name="teal_200">#FF03DAC5</color> <!-- 向导生成的青色。 -->
+    <color name="teal_700">#FF018786</color> <!-- 向导生成的深青。 -->
+    <color name="black">#FF000000</color> <!-- 黑色。 -->
+    <color name="white">#FFFFFFFF</color> <!-- 白色。 -->
+    <color name="mianban_beijing">#FFF5F5F5</color> <!-- 【能改】结果区浅灰。F5F5F5 就是浅灰。 -->
+</resources>

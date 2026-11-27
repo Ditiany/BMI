@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 【不能改】右上角菜单。xmlns:app 也是安卓固定登记，不是要打开的网址。 -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <!-- 【能改】id caidan_yuyan。showAsAction=never 表示放进右上角的三点里，不直接铺在标题栏上。 -->
+    <item
+        android:id="@+id/caidan_yuyan"
+        android:title="@string/caidan_yuyan"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/caidan_chongzhi"
+        android:title="@string/caidan_chongzhi"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/caidan_guanyu"
+        android:title="@string/caidan_guanyu"
+        app:showAsAction="never" />
+</menu>

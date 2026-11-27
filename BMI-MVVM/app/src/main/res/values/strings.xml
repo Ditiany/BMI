@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 【不能改】第一行是每个 XML 都有的。version 保持 1.0，encoding 保持 utf-8。 -->
+<!-- 【不能改】英文和中文两份 strings 的 name 必须完全一样。引号中间的句子才是屏幕上的字，能改。 -->
+<resources>
+    <!-- 【不能改】代号 yingyong_ming。清单文件 AndroidManifest.xml 在用它。能改的是引号里的英文。 -->
+    <string name="yingyong_ming">BMI Calculator</string>
+    <!-- 【能改】屏幕大标题的英文。 -->
+    <string name="pingmu_biaoti">BMI Calculator</string>
+    <!-- 【能改】身高框里的灰字。 -->
+    <string name="tishi_shengao">Height (cm)</string>
+    <!-- 【能改】体重框里的灰字。 -->
+    <string name="tishi_tizhong">Weight (kg)</string>
+    <!-- 【能改】年龄框里的灰字。 -->
+    <string name="tishi_nianling">Age</string>
+    <!-- 【能改】性别那一行的标题。 -->
+    <string name="biaoqian_xingbie">Gender</string>
+    <!-- 【能改】男。 -->
+    <string name="nan">Male</string>
+    <!-- 【能改】女。 -->
+    <string name="nv">Female</string>
+    <!-- 【能改】计算按钮上的字。 -->
+    <string name="jisuan">Calculate BMI</string>
+    <!-- 【能改】结果区标题。 -->
+    <string name="baogao_biaoti">BMI Report</string>
+    <!-- 【能改】还没计算时的说明。 -->
+    <string name="jieguo_zhanwei">Your BMI result will appear here.</string>
+    <!-- 【不能改】%1$.2f 是第 1 个数字，两位小数。%2$s 是第 2 段文字。%3$s 是第 3 段文字。这些符号不能改乱。 -->
+    <string name="jieguo_geshi">BMI: %1$.2f\n%2$s: %3$s</string>
+    <!-- 【能改】成人。 -->
+    <string name="chengren">Adult</string>
+    <!-- 【能改】青少年。 -->
+    <string name="qingshaonian">Youth</string>
+    <!-- 【能改】六个等级的英文。代号要和 Java 里的 R.string 一致。 -->
+    <string name="yanzhong_pianshou">Severely underweight</string>
+    <string name="pianshou">Underweight</string>
+    <string name="zhengchang">Normal</string>
+    <string name="chaozhong">Overweight</string>
+    <string name="feipang">Obese</string>
+    <string name="yanzhong_chaozhong">Severely overweight</string>
+    <!-- 【能改】三个错误句子。 -->
+    <string name="cuowu_kong">Please fill in height, weight and age.</string>
+    <string name="cuowu_xingbie">Please select your gender.</string>
+    <string name="cuowu_shuzi">Please enter valid values (height 50–250 cm, weight 10–350 kg, age 1–120).</string>
+    <!-- 【能改】右上角菜单的三句英文。 -->
+    <string name="caidan_yuyan">Switch language</string>
+    <string name="caidan_chongzhi">Reset</string>
+    <string name="caidan_guanyu">About</string>
+    <!-- 【能改】长按菜单。 -->
+    <string name="changan_fuzhi">Copy BMI report</string>
+    <string name="changan_qingchu">Clear report</string>
+    <!-- 【能改】复制成功后的短提示。 -->
+    <string name="tishi_yifuzhi">BMI report copied.</string>
+    <!-- 【能改】关于对话框。 -->
+    <string name="guanyu_biaoti">About BMI Calculator</string>
+    <string name="guanyu_neirong">A BMI calculator for Assignment 04. Health advice comes from DeepSeek.</string>
+    <!-- 【能改】健康建议的三句。 -->
+    <string name="jianyi_biaoqian">Health advice</string>
+    <string name="jianyi_jiazai">Fetching health advice...</string>
+    <string name="jianyi_shibai">Health advice is unavailable. Check the network and try again.</string>
+    <!-- 【能改】输入区标题，以及结果区下面的小提示。 -->
+    <string name="shuru_biaoti">Your information</string>
+    <string name="baogao_tishi">Long-press this report to copy or clear it.</string>
+</resources>

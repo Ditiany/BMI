@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 【不能改】清单文件。它告诉安卓：软件叫什么、从哪个界面启动、要不要网络。 -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 【不能改】INTERNET 是安卓规定的权限名字。要问 DeepSeek 就必须留着。不用网络的题目可以删掉这一行。 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/yingyong_ming"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Zhuti.Jisuanqi">
+        <!-- icon 和 roundIcon 是桌面图标，指向 mipmap 里向导生成的文件，不要改那些图片文件的名字。 -->
+        <!-- label 用字符串代号。theme 必须和 themes.xml 里的 style name 一致。 -->
+        <activity
+            android:name=".ZhuJiemian"
+            android:exported="true">
+            <!-- 【不能改】.ZhuJiemian 前面的点表示包名 com.example.bmimvvm。类名必须真实存在。 -->
+            <!-- 【不能改】exported=true 并且下面两行都在，这个界面才会出现在手机桌面的启动列表里。 -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

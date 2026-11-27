@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 【不能改】这个文件在 layout-land 文件夹里。手机横过来时安卓自动用它，不用在 Java 里判断。 -->
+<!-- 【能改】id 必须和竖屏 activity_main.xml 里的一样，否则 Java 的 findViewById 会找不到。 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="18dp"
+    android:weightSum="2">
+    <!-- horizontal：左右两栏。weightSum=2 表示两栏把宽度分成两份。 -->
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:fillViewport="true">
+        <!-- layout_width 用 0dp，再靠 layout_weight 分配宽度。这是安卓横排分栏的固定写法。 -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingEnd="16dp">
+
+            <TextView
+                android:id="@+id/wenzi_biaoti"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/pingmu_biaoti"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/shuru_shengao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/tishi_shengao"
+                android:inputType="numberDecimal"
+                android:singleLine="true" />
+
+            <EditText
+                android:id="@+id/shuru_tizhong"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/tishi_tizhong"
+                android:inputType="numberDecimal"
+                android:singleLine="true" />
+
+            <EditText
+                android:id="@+id/shuru_nianling"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/tishi_nianling"
+                android:inputType="number"
+                android:singleLine="true" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/biaoqian_xingbie"
+                android:textStyle="bold"
+                android:layout_marginTop="6dp" />
+
+            <RadioGroup
+                android:id="@+id/xuanze_xingbie"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <RadioButton
+                    android:id="@+id/xuanze_nan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/nan" />
+
+                <RadioButton
+                    android:id="@+id/xuanze_nv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/nv"
+                    android:layout_marginStart="16dp" />
+            </RadioGroup>
+
+            <Button
+                android:id="@+id/anniu_jisuan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/jisuan"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:paddingStart="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/baogao_biaoti"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/wenzi_jieguo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="180dp"
+                android:background="@drawable/jieguo_mianban"
+                android:padding="20dp"
+                android:gravity="center"
+                android:lineSpacingExtra="3dp"
+                android:text="@string/jieguo_zhanwei"
+                android:textSize="16sp"
+                android:textColor="@android:color/darker_gray"
+                android:longClickable="true" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/baogao_tishi"
+                android:textSize="12sp"
+                android:gravity="center"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

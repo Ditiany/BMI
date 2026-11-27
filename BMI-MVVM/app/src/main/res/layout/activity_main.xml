@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 【不能改】xmlns 那一长串不是网址，是安卓固定写法，换电脑也照抄。 -->
+<!-- 【能改】竖屏界面。控件从上到下排。 -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <!-- match_parent：和父控件一样大。fillViewport：内容少时也撑满一屏。这两个词不能改成拼音。 -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+        <!-- vertical：从上到下。wrap_content：有多高就多高。padding：内容离边缘 20dp。 -->
+
+        <!-- 【能改】id 是 wenzi_biaoti。@string/pingmu_biaoti 去 strings.xml 取大标题。 -->
+        <TextView
+            android:id="@+id/wenzi_biaoti"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/pingmu_biaoti"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 【能改】输入区的小标题。这个 TextView 没有 id，因为 Java 不需要找到它。 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/shuru_biaoti"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <!-- 【能改】id shuru_shengao。inputType=numberDecimal 表示可以输入小数。 -->
+        <EditText
+            android:id="@+id/shuru_shengao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/tishi_shengao"
+            android:inputType="numberDecimal"
+            android:singleLine="true"
+            android:layout_marginBottom="8dp" />
+
+        <!-- 【能改】id shuru_tizhong。 -->
+        <EditText
+            android:id="@+id/shuru_tizhong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/tishi_tizhong"
+            android:inputType="numberDecimal"
+            android:singleLine="true"
+            android:layout_marginBottom="8dp" />
+
+        <!-- 【能改】id shuru_nianling。inputType=number 表示整数键盘。 -->
+        <EditText
+            android:id="@+id/shuru_nianling"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/tishi_nianling"
+            android:inputType="number"
+            android:singleLine="true"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/biaoqian_xingbie"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp" />
+
+        <!-- 【能改】id xuanze_xingbie。horizontal 表示男和女横着排。 -->
+        <RadioGroup
+            android:id="@+id/xuanze_xingbie"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <RadioButton
+                android:id="@+id/xuanze_nan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nan" />
+
+            <RadioButton
+                android:id="@+id/xuanze_nv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nv"
+                android:layout_marginStart="20dp" />
+        </RadioGroup>
+
+        <!-- 【能改】id anniu_jisuan。Java 用这个 id 给按钮登记点击。 -->
+        <Button
+            android:id="@+id/anniu_jisuan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/jisuan"
+            android:textSize="16sp"
+            android:layout_marginBottom="18dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/baogao_biaoti"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <!-- 【能改】id wenzi_jieguo。background 指向 drawable/jieguo_mianban.xml，这才是浅灰底贴在哪一块。 -->
+        <TextView
+            android:id="@+id/wenzi_jieguo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="168dp"
+            android:background="@drawable/jieguo_mianban"
+            android:padding="18dp"
+            android:gravity="center"
+            android:lineSpacingExtra="3dp"
+            android:text="@string/jieguo_zhanwei"
+            android:textSize="16sp"
+            android:textColor="@android:color/darker_gray"
+            android:longClickable="true" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/baogao_tishi"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+</ScrollView>
